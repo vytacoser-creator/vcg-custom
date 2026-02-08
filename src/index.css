@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 220 25% 6%;
+    --foreground: 210 20% 92%;
+
+    --card: 220 22% 10%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 22% 10%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 190 95% 45%;
+    --primary-foreground: 220 25% 6%;
+
+    --secondary: 220 20% 16%;
+    --secondary-foreground: 210 20% 85%;
+
+    --muted: 220 18% 14%;
+    --muted-foreground: 215 15% 55%;
+
+    --accent: 45 100% 55%;
+    --accent-foreground: 220 25% 6%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 18% 18%;
+    --input: 220 18% 18%;
+    --ring: 190 95% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 220 22% 8%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 190 95% 45%;
+    --sidebar-primary-foreground: 220 25% 6%;
+    --sidebar-accent: 220 18% 14%;
+    --sidebar-accent-foreground: 210 20% 92%;
+    --sidebar-border: 220 18% 18%;
+    --sidebar-ring: 190 95% 45%;
+
+    /* Custom tokens */
+    --glow-primary: 190 95% 45%;
+    --glow-accent: 45 100% 55%;
+    --gradient-gaming: linear-gradient(135deg, hsl(190, 95%, 45%), hsl(220, 80%, 55%));
+    --gradient-gold: linear-gradient(135deg, hsl(45, 100%, 55%), hsl(35, 100%, 45%));
+    --shadow-neon: 0 0 20px hsl(190 95% 45% / 0.3);
+    --shadow-gold: 0 0 20px hsl(45 100% 55% / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-gaming {
+    font-family: 'Orbitron', sans-serif;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px hsl(190 95% 45% / 0.5), 0 0 30px hsl(190 95% 45% / 0.2);
+  }
+
+  .text-glow-gold {
+    text-shadow: 0 0 10px hsl(45 100% 55% / 0.5), 0 0 30px hsl(45 100% 55% / 0.2);
+  }
+
+  .border-glow {
+    box-shadow: 0 0 15px hsl(190 95% 45% / 0.15), inset 0 0 15px hsl(190 95% 45% / 0.05);
+  }
+
+  .card-gaming {
+    @apply bg-card border border-border rounded-lg;
+    box-shadow: 0 0 15px hsl(190 95% 45% / 0.08), 0 4px 20px hsl(220 25% 6% / 0.5);
+  }
+
+  .gradient-gaming {
+    background: linear-gradient(135deg, hsl(190, 95%, 45%), hsl(220, 80%, 55%));
+  }
+
+  .gradient-gold {
+    background: linear-gradient(135deg, hsl(45, 100%, 55%), hsl(35, 100%, 45%));
+  }
+}
